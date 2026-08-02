@@ -1,6 +1,4 @@
-import { Timer } from "easytimer.js";
-
-let timer = new Timer();
+let timer = new easytimer.Timer();
 
 let endDate = new Date("2026-08-05T07:00:00+10:00");
 
