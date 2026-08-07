@@ -1,13 +1,18 @@
 html, body {
-    min-height: 100%;
+    min-height: 100vh;
     margin: 0;
     text-align: center;
     font-family: "Times New Roman", Times, serif;
     background-color: lightblue;
 }
 
+body {
+    display: flex;
+    flex-direction: column;
+}
+
 .birthday-img {
-    width: 300px;
+    width: 500px;
     max-width: 100%;
     height: auto;
     object-fit: contain;
@@ -21,9 +26,5 @@ html, body {
 p {
     font-size: 5px;
     font-weight: bold;
-    position: fixed;
-    text-align: center;
-    width: 100%;
-    bottom: 0;
-    left: 0;
+    margin-top: auto;
 }
