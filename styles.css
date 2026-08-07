@@ -1,13 +1,29 @@
-body {
+html, body {
+    min-height: 100%;
+    margin: 0;
     text-align: center;
-    font-family: Arial;
+    font-family: "Times New Roman", Times, serif;
     background-color: lightblue;
 }
 
-h1 {
-    margin-top: 50px;
+.birthday-img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
 }
 
-h2 {
-    font-size: 60px;
+#timer {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 5px;
+    font-weight: bold;
+    position: fixed;
+    text-align: center;
+    width: 100%;
+    bottom: 0;
+    left: 0;
 }
